@@ -1,0 +1,122 @@
+/* Estilo base del body que ya tenías */
+body {
+  background: radial-gradient(circle at top left, #0a0f1c, #000);
+  font-family: "Share Tech Mono", monospace;
+  color: #e0eaff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Contenedor principal */
+.ocr-container {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(15, 20, 40, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.2);
+}
+
+/* Título */
+.ocr-title {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00eaff;
+  text-shadow: 0 0 8px rgba(0, 200, 255, 0.8);
+}
+
+/* Botón */
+.ocr-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00eaff, #0066ff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ocr-btn:hover {
+  background: linear-gradient(90deg, #00c8ff, #0044cc);
+  transform: scale(1.05);
+}
+
+/* Input de archivos */
+.ocr-input {
+  display: block;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+  background: #1a1f3d;
+  color: #e0eaff;
+  border: 1px solid #00eaff;
+  cursor: pointer;
+}
+
+/* Grid de imágenes */
+.ocr-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.ocr-image-card {
+  background: #111426;
+  border: 1px solid #00eaff33;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0, 200, 255, 0.15);
+}
+
+.ocr-image-card img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* Resultados OCR */
+.ocr-result {
+  margin-top: 40px;
+}
+
+.ocr-result-card {
+  background: #0d1326;
+  border: 1px solid #00eaff55;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px rgba(0, 200, 255, 0.1);
+}
+
+.ocr-result-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #00c8ff;
+}
+
+.ocr-result-card p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+/* Colores para resaltar info */
+.text-detectado {
+  color: #7dffb2;
+}
+
+.text-numeros {
+  color: #ffeb7d;
+}
+
+.text-suma {
+  color: #7dd0ff;
+}
